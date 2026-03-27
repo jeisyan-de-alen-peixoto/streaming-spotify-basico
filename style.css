@@ -1,0 +1,82 @@
+/* Configurações Globais */
+body {
+    background-color: #121212; /* Fundo escuro (Estilo Spotify) */
+    color: #fff;               /* Texto branco */
+    font-family: Arial, sans-serif; /* Fonte padrão e limpa */
+    margin: 0;
+    padding: 0;
+    display: flex;             /* Centraliza tudo verticalmente na tela */
+    flex-direction: column;    
+    align-items: center;       /* Centraliza horizontalmente */
+    min-height: 100vh;        /* Garante que o fundo cubra a tela toda */
+}
+
+header {
+    margin-top: 10vh;          /* Espaço no topo */
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;         /* Tamanho do título */
+    color: #1DB954;             /* Verde Spotify */
+}
+
+/* Seção de Perfis */
+.perfis ul {
+    list-style: none;         /* Remove os "pontinhos" da lista */
+    padding: 0;
+    display: flex;             /* Coloca os perfis lado a lado */
+    flex-wrap: wrap;          /* Quebra a linha se não couber (responsivo) */
+    justify-content: center;   /* Centraliza a lista */
+}
+
+.perfis li {
+    margin: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.perfis img {
+    width: 150px;              /* Tamanho da imagem */
+    height: 150px;             /* Tamanho da imagem */
+    border-radius: 50%;        /* Faz a foto ficar redonda */
+    object-fit: cover;         /* Ajusta a imagem sem esticar */
+    border: 3px solid transparent; /* Borda invisível por padrão */
+    transition: all 0.3s ease;  /* Animação suave ao passar o mouse */
+}
+
+/* Efeito ao passar o mouse (Hover) */
+.perfis li:hover img {
+    border-color: #fff;        /* Borda fica branca */
+    transform: scale(1.05);     /* A imagem aumenta levemente */
+}
+
+.perfis span {
+    display: block;            /* Garante que o nome fique embaixo da foto */
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Botão Gerenciar Perfis */
+.gerenciar-perfis {
+    margin-top: 40px;
+    margin-bottom: 5vh;
+}
+
+.gerenciar-perfis button {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #888;
+    padding: 10px 30px;
+    font-size: 1rem;
+    border-radius: 20px;       /* Botão arredondado */
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.gerenciar-perfis button:hover {
+    border-color: #fff;
+    background-color: #fff;
+    color: #121212;
+}
